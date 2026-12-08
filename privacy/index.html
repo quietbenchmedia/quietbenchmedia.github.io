@@ -17,7 +17,7 @@
 
   <section id="vi" lang="vi">
     <h1 style="font-size:1.5rem">Chính sách quyền riêng tư</h1>
-    <p class="muted">Cập nhật lần cuối: 07/12/2026</p>
+    <p class="muted">Cập nhật lần cuối: 08/12/2026 (áp dụng từ phiên bản 1.1 của cả hai ứng dụng)</p>
     <p>Chính sách này áp dụng cho các ứng dụng Android do <strong>Quietbench</strong> phát hành trên Google Play:</p>
     <ul>
       <li><strong>Góp Gạo – Chia tiền nhóm</strong></li>
@@ -27,8 +27,8 @@
     <h2>1. Dữ liệu bạn nhập</h2>
     <p>Các ứng dụng không yêu cầu đăng ký tài khoản. Chúng tôi không thu thập tên, email, số điện thoại hay danh bạ của bạn.</p>
     <ul>
-      <li><strong>Góp Gạo:</strong> tên nhóm, tên thành viên, các khoản chi và thông tin tài khoản nhận tiền (để tạo mã QR chuyển khoản) do bạn tự nhập. Tất cả <strong>chỉ lưu trên thiết bị của bạn</strong> và không gửi về máy chủ nào của chúng tôi. Ứng dụng không giữ tiền và không thực hiện thanh toán. Việc chuyển tiền diễn ra trong ứng dụng ngân hàng của bạn.</li>
-      <li><strong>Phố Lồng Đèn:</strong> tiến độ chơi (màn đã qua, số gợi ý) được lưu trên thiết bị.</li>
+      <li><strong>Góp Gạo:</strong> tên nhóm, tên thành viên, các khoản chi (kể cả khoản chi định kỳ, loại tiền và tỷ giá bạn tự nhập) và thông tin tài khoản nhận tiền (để tạo mã QR chuyển khoản) do bạn tự nhập. Tất cả <strong>chỉ lưu trên thiết bị của bạn</strong> và không gửi về máy chủ nào của chúng tôi. Ứng dụng không lấy tỷ giá từ Internet và đã tắt sao lưu tự động của Android cho dữ liệu này. Ứng dụng không giữ tiền và không thực hiện thanh toán. Việc chuyển tiền diễn ra trong ứng dụng ngân hàng của bạn.</li>
+      <li><strong>Phố Lồng Đèn:</strong> tiến độ chơi (màn đã qua, số gợi ý), ván đang chơi dở và chuỗi thử thách hằng ngày được lưu trên thiết bị.</li>
     </ul>
     <p>Khi bạn chủ động chia sẻ (ví dụ gửi ảnh quyết toán qua Zalo, Messenger) hoặc xuất file sao lưu, dữ liệu được chuyển tới ứng dụng hay vị trí do bạn chọn.</p>
 
@@ -38,24 +38,33 @@
       <li>mã nhận dạng quảng cáo (Advertising ID) của thiết bị;</li>
       <li>địa chỉ IP, từ đó suy ra vị trí gần đúng;</li>
       <li>thông tin thiết bị và ứng dụng;</li>
-      <li>tương tác với quảng cáo, dữ liệu chẩn đoán.</li>
+      <li>tương tác với quảng cáo, dữ liệu chẩn đoán (nhật ký sự cố, hiệu năng).</li>
     </ul>
     <p>Tại các khu vực có luật bảo vệ dữ liệu (như Khu vực Kinh tế châu Âu, Vương quốc Anh, Thụy Sĩ và một số bang của Hoa Kỳ), ứng dụng sẽ hỏi ý kiến bạn trước khi hiển thị quảng cáo cá nhân hóa. Bạn có thể thay đổi lựa chọn bất cứ lúc nào trong mục <em>Tùy chọn quyền riêng tư</em> của ứng dụng.</p>
     <p>Bạn cũng có thể đặt lại hoặc xóa mã quảng cáo trong phần cài đặt Google của thiết bị. Xem thêm: <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">Cách Google sử dụng dữ liệu từ các trang web và ứng dụng đối tác</a>.</p>
 
-    <h2>3. Trẻ em</h2>
+    <h2>3. Báo cáo lỗi và thống kê (Google Firebase)</h2>
+    <p>Chúng tôi dùng dịch vụ Firebase của Google để tìm và sửa lỗi, và với Phố Lồng Đèn để cân chỉnh độ khó. Google xử lý dữ liệu này thay mặt chúng tôi.</p>
+    <ul>
+      <li><strong>Firebase Crashlytics (cả hai ứng dụng):</strong> khi ứng dụng gặp lỗi, gửi thông tin kỹ thuật gồm loại lỗi và vị trí trong mã, đời máy, phiên bản Android, trạng thái ứng dụng lúc lỗi, và một mã cài đặt ngẫu nhiên (không gắn với danh tính của bạn). Góp Gạo không gửi tên nhóm, tên người, số tiền hay số tài khoản trong báo cáo lỗi. Báo cáo lỗi được giữ 90 ngày. Trong Góp Gạo, bạn tắt được ở <em>Cài đặt → Gửi báo cáo lỗi ẩn danh</em>.</li>
+      <li><strong>Google Analytics for Firebase (chỉ Phố Lồng Đèn):</strong> số liệu chơi ẩn danh (màn bắt đầu, thắng hay bỏ, số nước, thời gian, lượt xem quảng cáo tặng thưởng), một mã cài đặt ngẫu nhiên, vị trí thô (quốc gia, vùng) suy từ địa chỉ IP và thông tin thiết bị. Không thu thập mã quảng cáo, không đặt mã người dùng. Góp Gạo không dùng Google Analytics.</li>
+    </ul>
+    <p>Ở Khu vực Kinh tế châu Âu, Vương quốc Anh và Thụy Sĩ, Phố Lồng Đèn chỉ bật thống kê và báo cáo lỗi khi bạn đồng ý trong form quyền riêng tư; bạn đổi lại được ở <em>Cài đặt → Tùy chọn quyền riêng tư</em>. Ở các nơi khác, tính năng này bật mặc định. Dữ liệu được mã hóa khi truyền.</p>
+
+    <h2>4. Trẻ em</h2>
     <p>Các ứng dụng không hướng tới trẻ em dưới 13 tuổi và không cố ý thu thập dữ liệu của trẻ em.</p>
 
-    <h2>4. Lưu trữ và xóa dữ liệu</h2>
+    <h2>5. Lưu trữ và xóa dữ liệu</h2>
     <p>Dữ liệu trong ứng dụng nằm trên thiết bị của bạn và bị xóa khi bạn xóa dữ liệu ứng dụng hoặc gỡ ứng dụng. Chúng tôi không có bản sao nên không thể khôi phục hộ. Hãy dùng chức năng sao lưu nếu cần giữ dữ liệu.</p>
+    <p>Báo cáo lỗi tự xóa sau 90 ngày; dữ liệu thống kê chi tiết theo sự kiện được giữ 2 tháng, dữ liệu gắn với mã cài đặt được giữ tối đa 14 tháng kể từ lần dùng cuối; các báo cáo tổng hợp không chứa thông tin nhận dạng. Gỡ ứng dụng hoặc xóa dữ liệu ứng dụng sẽ tạo mã cài đặt mới. Bạn có thể đặt lại mã quảng cáo trong cài đặt Google của thiết bị, hoặc gửi email cho chúng tôi để yêu cầu xóa dữ liệu.</p>
 
-    <h2>5. Bảo mật</h2>
-    <p>Kết nối tới dịch vụ quảng cáo của Google được mã hóa khi truyền (HTTPS).</p>
+    <h2>6. Bảo mật</h2>
+    <p>Kết nối tới các dịch vụ của Google (quảng cáo, Firebase) được mã hóa khi truyền (HTTPS).</p>
 
-    <h2>6. Thay đổi chính sách</h2>
+    <h2>7. Thay đổi chính sách</h2>
     <p>Nếu ứng dụng thay đổi cách xử lý dữ liệu (ví dụ thêm công cụ phân tích hoặc báo lỗi), chúng tôi sẽ cập nhật trang này và ngày cập nhật ở trên trước khi phát hành phiên bản đó.</p>
 
-    <h2>7. Liên hệ</h2>
+    <h2>8. Liên hệ</h2>
     <p>Email: <a href="mailto:quietbench.media@gmail.com">quietbench.media@gmail.com</a></p>
   </section>
 
@@ -63,7 +72,7 @@
 
   <section id="en" lang="en">
     <h1 style="font-size:1.5rem">Privacy Policy</h1>
-    <p class="muted">Last updated: December 7, 2026</p>
+    <p class="muted">Last updated: December 8, 2026 (applies from version 1.1 of both apps)</p>
     <p>This policy applies to the Android apps published by <strong>Quietbench</strong> on Google Play:</p>
     <ul>
       <li><strong>Góp Gạo – Chia tiền nhóm</strong> (group expense splitter)</li>
@@ -73,8 +82,8 @@
     <h2>1. Data you enter</h2>
     <p>The apps do not require an account. We do not collect your name, email address, phone number or contacts.</p>
     <ul>
-      <li><strong>Góp Gạo:</strong> group names, member names, expenses and the bank account details you enter to generate transfer QR codes are <strong>stored only on your device</strong> and are never sent to our servers. The app does not hold money or process payments; transfers happen in your own banking app.</li>
-      <li><strong>Phố Lồng Đèn:</strong> game progress (levels completed, hints) is stored on your device.</li>
+      <li><strong>Góp Gạo:</strong> group names, member names, expenses (including recurring expenses, currencies and exchange rates you enter) and the bank account details you enter to generate transfer QR codes are <strong>stored only on your device</strong> and are never sent to our servers. The app does not fetch exchange rates from the Internet, and Android auto-backup is disabled for this data. The app does not hold money or process payments; transfers happen in your own banking app.</li>
+      <li><strong>Phố Lồng Đèn:</strong> game progress (levels completed, hints), an unfinished game and your daily-challenge streak are stored on your device.</li>
     </ul>
     <p>When you choose to share (for example, sending a settlement image to a chat app) or export a backup file, the data goes to the app or location you pick.</p>
 
@@ -84,24 +93,33 @@
       <li>your device's advertising ID;</li>
       <li>your IP address, from which an approximate location is derived;</li>
       <li>device and app information;</li>
-      <li>ad interactions and diagnostics.</li>
+      <li>ad interactions and diagnostics (crash logs, performance).</li>
     </ul>
     <p>Where required by law (for example in the EEA, the UK, Switzerland and certain US states), the apps ask for your consent before showing personalized ads. You can change your choice at any time under <em>Privacy options</em> in the app.</p>
     <p>You can reset or delete your advertising ID in your device's Google settings. Learn more: <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">How Google uses information from sites or apps that use its services</a>.</p>
 
-    <h2>3. Children</h2>
+    <h2>3. Crash reporting and analytics (Google Firebase)</h2>
+    <p>We use Google's Firebase services to find and fix bugs and, for Phố Lồng Đèn, to tune difficulty. Google processes this data on our behalf.</p>
+    <ul>
+      <li><strong>Firebase Crashlytics (both apps):</strong> when an app hits an error, it sends technical information: the error type and code location, device model, Android version, app state at the time of the error, and a random installation ID that is not linked to your identity. Góp Gạo does not include group names, people's names, amounts or account numbers in crash reports. Crash reports are kept for 90 days. In Góp Gạo you can turn this off under <em>Settings → Send anonymous crash reports</em>.</li>
+      <li><strong>Google Analytics for Firebase (Phố Lồng Đèn only):</strong> anonymous gameplay statistics (level started, won or quit, moves, time, rewarded ads watched), a random installation ID, coarse location (country, region) derived from your IP address, and device information. It does not collect the advertising ID and sets no user ID. Góp Gạo does not use Google Analytics.</li>
+    </ul>
+    <p>In the EEA, the UK and Switzerland, Phố Lồng Đèn enables analytics and crash reporting only if you consent in the privacy form; you can change this under <em>Settings → Privacy options</em>. Elsewhere it is on by default. Data is encrypted in transit.</p>
+
+    <h2>4. Children</h2>
     <p>The apps are not directed to children under 13 and do not knowingly collect data from children.</p>
 
-    <h2>4. Retention and deletion</h2>
+    <h2>5. Retention and deletion</h2>
     <p>In-app data stays on your device and is deleted when you clear the app's data or uninstall it. We keep no copy, so we cannot restore it for you. Use the backup feature if you need to keep your data.</p>
+    <p>Crash reports are deleted after 90 days; detailed event-level analytics data is kept for 2 months, and data linked to the installation ID is kept for up to 14 months after last use; aggregated reports contain no identifying information. Uninstalling the app or clearing its data creates a new installation ID. You can reset your advertising ID in your device's Google settings, or email us to request deletion.</p>
 
-    <h2>5. Security</h2>
-    <p>Connections to Google's ad services are encrypted in transit (HTTPS).</p>
+    <h2>6. Security</h2>
+    <p>Connections to Google services (ads, Firebase) are encrypted in transit (HTTPS).</p>
 
-    <h2>6. Changes</h2>
+    <h2>7. Changes</h2>
     <p>If an app changes how it handles data (for example by adding analytics or crash reporting), we will update this page and the date above before releasing that version.</p>
 
-    <h2>7. Contact</h2>
+    <h2>8. Contact</h2>
     <p>Email: <a href="mailto:quietbench.media@gmail.com">quietbench.media@gmail.com</a></p>
   </section>
 
